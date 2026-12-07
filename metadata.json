@@ -1,0 +1,6 @@
+{
+  "name": "Doraemon Nobi Town Open World",
+  "description": "A GTA-style first-person 3D open-world Doraemon neighborhood game featuring an authentic, fully enterable two-story Nobita's House, analog joystick controls, auto-landscape mode, radar minimap, full interactive world map, and health bar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
